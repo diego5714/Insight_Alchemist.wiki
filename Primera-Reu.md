@@ -7,7 +7,7 @@ De momento tenemos las siguientes opciones de bases de datos que podríamos util
 * Datos de anime: [https://www.kaggle.com/datasets/azathoth42/myanimelist](https://www.kaggle.com/datasets/azathoth42/myanimelist)
 * Spotify: [https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset/data](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset/data)
 * Mejores musicales: [https://www.kaggle.com/datasets/bwandowando/rotten-tomatoes-best-musicals-of-all-time](https://www.kaggle.com/datasets/bwandowando/rotten-tomatoes-best-musicals-of-all-time)
-* Job Dataset: (https://www.kaggle.com/datasets/bwandowando/rotten-tomatoes-best-musicals[https://www.kaggle.com/datasets/ravindrasinghrana/job-description-dataset](https://www.kaggle.com/datasets/ravindrasinghrana/job-description-dataset)
+* Job Dataset: [https://www.kaggle.com/datasets/ravindrasinghrana/job-description-dataset](https://www.kaggle.com/datasets/ravindrasinghrana/job-description-dataset)
 * Detección de cancer de piel: [https://www.kaggle.com/datasets/isabelocastillo/datos-limpios](https://www.kaggle.com/datasets/isabelocastillo/datos-limpios)
 
 Dentro de los días que siguen, vamos a revisar bien los data sets y definir si nos sirven o no, para usarlo en el curso.
