@@ -6,7 +6,7 @@ De momento tenemos las siguientes opciones de bases de datos que podríamos util
 * Datos del cambio climático obtenidos por el ministerio de ciencias: [https://github.com/MinCiencia/Datos-CambioClimatico/tree/main?tab=readme-ov-file](https://github.com/MinCiencia/Datos-CambioClimatico/tree/main?tab=readme-ov-file)
 * Datos de anime: [https://www.kaggle.com/datasets/azathoth42/myanimelist](https://www.kaggle.com/datasets/azathoth42/myanimelist)
 * Spotify: [https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset/data](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset/data)
-* Mejores musicales: [https://www.kaggle.com/datasets/bwandowando/rotten-tomatoes-best-musicals-of-all-time]-of-all-time)
+* Mejores musicales: [https://www.kaggle.com/datasets/bwandowando/rotten-tomatoes-best-musicals-of-all-time](https://www.kaggle.com/datasets/bwandowando/rotten-tomatoes-best-musicals-of-all-time)
 * Job Dataset: (https://www.kaggle.com/datasets/bwandowando/rotten-tomatoes-best-musicals[https://www.kaggle.com/datasets/ravindrasinghrana/job-description-dataset](https://www.kaggle.com/datasets/ravindrasinghrana/job-description-dataset)
 * Detección de cancer de piel: [https://www.kaggle.com/datasets/isabelocastillo/datos-limpios](https://www.kaggle.com/datasets/isabelocastillo/datos-limpios)
 
