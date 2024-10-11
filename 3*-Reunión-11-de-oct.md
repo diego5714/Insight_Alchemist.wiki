@@ -1,5 +1,8 @@
 Tenemos una pregunta más además de las del hito 1 (informe):
-4.- Qué tanto influye la región con la cantidad de cancioes en el top (considerando la cantidad de usuarios).
+1. Informe
+2. Informe
+3. Informe
+4. Qué tanto influye la región con la cantidad de cancioes en el top (considerando la cantidad de usuarios).
 
 Acordamos separarnos en subgrupos:
 
