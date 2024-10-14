@@ -1,6 +1,6 @@
-Pancho -> Pregunta 3 del informe clf gridsearch
-Diego Soto -> Pregunta 1 del informe clf probar con todos
-Diego Opazo -> Pregunta 2 del informe clf DecissionTree
+*Pancho -> Pregunta 3 del informe clf gridsearch
+*Diego Soto -> Pregunta 1 del informe clf probar con todos
+*Diego Opazo -> Pregunta 2 del informe clf DecissionTree
 
 hacer un oversampled y/o subsampled.
 
